@@ -32,6 +32,9 @@ import GetStartedPage from "@/features/get-started/pages/GetStartedPage";
 // Transactions page
 import TransactionsPage from "@/features/transactions/pages/TransactionsPage";
 
+// Dars jadvali (o'z sinfi + Google Sheets'dagi tasdiqlanmagan o'zgarish belgisi)
+import MySchedulePage from "@/features/schedule/pages/MySchedulePage";
+
 // Attendance page (o'quvchining o'z davomati)
 import MyAttendancePage from "@/features/attendance/pages/MyAttendancePage";
 
@@ -105,6 +108,7 @@ const Routes = () => {
           {/* Moliya bo'limi o'quvchi/ota-onaga YOPIQ (2026-11-17) — eski
               havola yoki xatcho'p bosh sahifaga qaytadi */}
           <Route path="/finance" element={<Navigate to="/dashboard" replace />} />
+          <Route path="/schedule" element={<MySchedulePage />} />
           <Route path="/attendance" element={<MyAttendancePage />} />
 
           {/* Statistics */}

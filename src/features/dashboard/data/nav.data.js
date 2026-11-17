@@ -1,6 +1,7 @@
 // Icons
 import {
   CalendarCheck,
+  CalendarDays,
   Coins,
   Gamepad2,
   GraduationCap,
@@ -12,6 +13,14 @@ import {
 // o'quvchi va ota-onaga umuman ko'rsatilmaydi, server ham `/api/invoices/my`
 // ni yopgan. Kartani qaytarmang.
 const topNavItems = [
+  {
+    to: "/schedule",
+    label: "Dars jadvali",
+    description: "Sinfingizning haftalik darslari",
+    icon: CalendarDays,
+    gradientFrom: "from-sky-400",
+    gradientTo: "to-sky-700",
+  },
   {
     to: "/attendance",
     label: "Davomatim",
