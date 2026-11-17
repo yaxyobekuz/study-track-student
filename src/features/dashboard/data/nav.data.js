@@ -5,19 +5,13 @@ import {
   Gamepad2,
   GraduationCap,
   TriangleAlert,
-  Wallet,
 } from "lucide-react";
 
-// Bosh sahifadagi asosiy kartalar
+// Bosh sahifadagi asosiy kartalar.
+// ⚠️ "Mening moliyam" ATAYLAB YO'Q (biznes qarori, 2026-11-17): moliya bo'limi
+// o'quvchi va ota-onaga umuman ko'rsatilmaydi, server ham `/api/invoices/my`
+// ni yopgan. Kartani qaytarmang.
 const topNavItems = [
-  {
-    to: "/finance",
-    label: "Mening moliyam",
-    description: "Qolgan qarz va to'lovlar",
-    icon: Wallet,
-    gradientFrom: "from-blue-400",
-    gradientTo: "to-blue-700",
-  },
   {
     to: "/attendance",
     label: "Davomatim",

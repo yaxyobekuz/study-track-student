@@ -32,9 +32,6 @@ import GetStartedPage from "@/features/get-started/pages/GetStartedPage";
 // Transactions page
 import TransactionsPage from "@/features/transactions/pages/TransactionsPage";
 
-// Finance page (tarif, o'quv yili va oylik to'lov majburiyatlari)
-import MyFinancePage from "@/features/finance/pages/MyFinancePage";
-
 // Attendance page (o'quvchining o'z davomati)
 import MyAttendancePage from "@/features/attendance/pages/MyAttendancePage";
 
@@ -105,7 +102,9 @@ const Routes = () => {
           <Route path="/profile" element={<ProfilePage />} />
           <Route path="/profile/edit" element={<ProfileEditPage />} />
           <Route path="/transactions" element={<TransactionsPage />} />
-          <Route path="/finance" element={<MyFinancePage />} />
+          {/* Moliya bo'limi o'quvchi/ota-onaga YOPIQ (2026-11-17) — eski
+              havola yoki xatcho'p bosh sahifaga qaytadi */}
+          <Route path="/finance" element={<Navigate to="/dashboard" replace />} />
           <Route path="/attendance" element={<MyAttendancePage />} />
 
           {/* Statistics */}
