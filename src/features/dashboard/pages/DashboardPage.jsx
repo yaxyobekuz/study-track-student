@@ -17,6 +17,7 @@ import usePremium from "@/features/premium/hooks/usePremium";
 // Components
 import WeeklyStats from "../components/WeeklyStats";
 import StoriesPanel from "../components/StoriesPanel";
+import BirthdayGreetingCard from "@/features/birthday/components/BirthdayGreetingCard";
 import List, { ListItem } from "@/shared/components/ui/List";
 import BottomNavbar from "@/shared/components/ui/BottomNavbar";
 
@@ -54,6 +55,9 @@ const DashboardPage = () => {
             <Mails strokeWidth={1.5} size={20} />
           </Link>
         </div>
+
+        {/* Tug'ilgan kun tabrigi — faqat o'sha kuni chiziladi */}
+        <BirthdayGreetingCard />
 
         {/* Stories Panel */}
         <StoriesPanel />

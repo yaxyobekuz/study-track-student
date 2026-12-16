@@ -21,6 +21,7 @@ import Card from "@/shared/components/ui/Card";
 import Button from "@/shared/components/ui/button/Button";
 import BottomNavbar from "@/shared/components/ui/BottomNavbar";
 import StudentAvatar from "@/shared/components/ui/StudentAvatar";
+import BirthdayGreetingCard from "@/features/birthday/components/BirthdayGreetingCard";
 import PremiumBuyModal from "@/features/premium/components/PremiumBuyModal";
 import DiagnosticProfileCards from "@/features/diagnostics/components/DiagnosticProfileCards";
 
@@ -45,6 +46,9 @@ const ProfilePage = () => {
       <div className="container space-y-4">
         {/* Title */}
         <h1 className="text-primary font-bold text-xl">Profil</h1>
+
+        {/* Tug'ilgan kun tabrigi — faqat o'sha kuni chiziladi */}
+        <BirthdayGreetingCard />
 
         {/* Primary Details */}
         <Card title="Umumiy ma'lumotlar" className="space-y-4">
